@@ -18,7 +18,7 @@ export default function AboutCard({
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.6 }}
-      className="card p-6 group"
+      className="card p-6 group text-codrix-muted hover:text-codrix-text transition relative overflow-hidden group hover:shadow-glow"
     >
       <motion.h3
         initial={{ opacity: 0, y: 10 }}

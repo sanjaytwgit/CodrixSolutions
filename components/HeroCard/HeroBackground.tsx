@@ -10,7 +10,6 @@ export default function HeroBackground({ mouseBg }: { mouseBg: string }) {
         loop
         playsInline
         preload="metadata"
-        poster="/og.png"
         className="w-full h-full object-cover brightness-75 saturate-125"
       >
         <source src="/animations.mp4" type="video/mp4" />
